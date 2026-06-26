@@ -548,8 +548,4 @@ for k, v in data.items():
 - GANomaly, reconstruction baselines, FUN-AD, and the reconstruction-AUC probe use related but not identical scoring conventions. Always report which score is being used.
 - Temporal baselines can require much smaller batch sizes than single-frame baselines.
 
----
 
-## 7. Reference
-
-Akcay, S., Atapour-Abarghouei, A., & Breckon, T. P. (2018). *GANomaly: Semi-Supervised Anomaly Detection via Adversarial Training.* ACCV 2018.
